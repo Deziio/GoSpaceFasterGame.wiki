@@ -14,7 +14,7 @@ Ans: primitive data types = Byte, short, int, long, float, double, boolean and c
 Ans: static use for make this not limited in any object and make this to belong to class.
 
 5. Why can’t you access “non-static variables” in the “static” context?
-Ans: 
+Ans: When you use static that is mean you make it not limited in object but non-static variables is access with an object reference.
 
 6. What is a constructor? What does a “default constructor” look like?
 Ans: Constructor is the specific method and it use for load the objects.
