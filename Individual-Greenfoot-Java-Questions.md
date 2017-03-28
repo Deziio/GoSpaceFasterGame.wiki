@@ -38,4 +38,4 @@ Ans: finally use for when you have to use catching Exception(try-catch) but fina
 Ans:  it's a specific data type that contain group of constant like day, month etc.
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-Ans: 
+Ans: - Set, list and map.
