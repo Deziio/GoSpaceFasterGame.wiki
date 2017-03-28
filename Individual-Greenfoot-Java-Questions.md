@@ -8,8 +8,8 @@ Ans: JRE is a Java Virtual Machine that program have to had it for use to run th
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 Ans: primitive data types = Byte, short, int, long, float, double, boolean and char
 
-     Autoboxing is conversion of primitive data to change it to object wrapper classes.
-     Unboxing is conversion of object wrapper classes to change it to primitive data.
+     Autoboxing is auto conversion that java compiler make primitive data to change it to object wrapper classes.
+     Unboxing is like autoboxing but it change object wrapper classes to primitive data.
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
 Ans: static use for make this not limited in any object and make this to belong to class.
