@@ -32,7 +32,7 @@ Ans: String class is immutable and it's slow because it spend more memory and ca
      StringBuffer is the same as StringBuilder class but StringBuilder is faster because it not thread safe.
 
 10. What is the difference between the “final” keyword and the “finally” keyword?
-Ans: 
+Ans: finally use for when you have to use catching Exception(try-catch) but final not use it.
 
 11. What are Java’s “enum” classes?
 Ans:  it's a specific data type that contain group of constant like day, month etc.
